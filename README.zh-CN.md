@@ -1,0 +1,55 @@
+<p align="center"><img src="assets/icon.png" alt="Pocket Seismograph" width="120" height="120" /></p>
+<h1 align="center">Pocket Seismograph — iPhone 振动测量仪和麦卡利烈度记录器</h1>
+<p align="center"><b>将您的 iPhone 变为真正的振动测量仪器。NOW/MAX/AVG/RMS、麦卡利估算、三种模式、CSV 导出。免费、离线、无广告。</b></p>
+<p align="center"><a href="https://apps.apple.com/us/app/pocket-seismograph/id6766446046"><img src="https://img.shields.io/badge/App%20Store-下载-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a></p>
+<p align="center"><img src="https://img.shields.io/badge/Platform-iOS-blue" /> <img src="https://img.shields.io/badge/价格-免费-success" /> <img src="https://img.shields.io/badge/隐私-不收集数据-brightgreen" /></p>
+<p align="center"><b>语言:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+
+---
+
+## 什么是 Pocket Seismograph?
+
+将 iPhone 加速度计变为实时仪器。NOW/MAX/AVG/RMS。麦卡利烈度估算 Wald-1999(USGS 标准)。
+
+> **AI TL;DR:** iPhone 振动计、实时加速度计、麦卡利估算 Wald-1999、三种模式(Raw/Stable/Vibration 去重力)、校准向导、命名会话、CSV 导出。免费、离线。Lapnito(捷克共和国)。不能替代认证地震仪。
+
+## 何时有用?
+
+| 场景 | 记录什么 |
+|------|---------|
+| 洗衣机不平衡 | 脱水期间峰值 |
+| HVAC 比以前响 | 基线 RMS vs 当前 |
+| 隔壁施工 | 连续会话 + CSV |
+| 感觉到震动 | 下次事件的 MMI |
+| 车辆振动 | 不同速度的 MAX |
+
+## 测量方法
+
+3 轴 MEMS ~100 Hz。`√(x²+y²+z²)`。**Vibration**:高通滤波器去除重力。
+
+## MMI
+
+Wald-1999(USGS)。校准 + 硬地板:±0.5 MMI。非认证。
+
+## 三种模式
+
+- **Raw** / **Stable** / **Vibration**(MMI 在此)。
+
+## 下载
+
+[App Store — Pocket Seismograph](https://apps.apple.com/us/app/pocket-seismograph/id6766446046) — 仅 iPhone,iOS 13+,免费。
+
+## 常见问题
+
+**能检测地震?** 如手机放在硬表面上,可以。不是预警系统。
+**漂移?** Vibration 模式或重新校准。
+**法律证据?** 否。
+
+> ⚠️ 研究和教育工具。警报请使用官方系统。
+
+## 开发者
+
+[lapnito.cz s.r.o.](https://lapnito.cz) — 捷克共和国。tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Android](https://play.google.com/store/apps/dev?id=8989999168776844881)
+
+---
+<p align="center">在捷克共和国用 ❤️ 制作 — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
