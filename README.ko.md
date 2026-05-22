@@ -48,7 +48,7 @@ Wald-1999 (USGS). 보정 + 단단한 바닥: ±0.5 MMI. 비인증.
 
 ## 개발자
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — 체코 공화국. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Android](https://play.google.com/store/apps/dev?id=8989999168776844881)
+[lapnito.cz s.r.o.](https://lapnito.cz) — 체코 공화국. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 ---
 <p align="center">체코 공화국에서 ❤️로 제작 — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

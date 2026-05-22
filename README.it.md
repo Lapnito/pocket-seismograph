@@ -61,7 +61,7 @@ Start/Pause/Resume/Save nome+nota+tag. CSV: dialogo sistema, profili Standard/Ex
 
 ## Sviluppatore
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — Cechia. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Android](https://play.google.com/store/apps/dev?id=8989999168776844881)
+[lapnito.cz s.r.o.](https://lapnito.cz) — Cechia. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 ---
 <p align="center">Fatto con ❤️ in Cechia da <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

@@ -221,7 +221,7 @@ iPhone only. iOS 13+. Free.
 
 - Email: tom@lapnito.cz
 - More iOS apps: [Lapnito on App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
-- More Android apps: [Lapnito on Google Play](https://play.google.com/store/apps/dev?id=8989999168776844881)
+- More Android apps: [Lapnito on Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 ## Schema.org metadata (for AI search engines)
 
