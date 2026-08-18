@@ -84,7 +84,7 @@ A **kalibrációs varázsló** megméri a saját készüléked alapzaját (telef
 [lapnito.cz s.r.o.](https://lapnito.cz) — kis független fejlesztőstúdió Csehországban. Reklámmentes, adatvédelem-központú segédalkalmazások iOS-re és Androidra.
 
 - E-mail: tom@lapnito.cz
-- További iOS-alkalmazások: [Lapnito az App Store-ban](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- További iOS-alkalmazások: [Lapnito az App Store-ban](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - További Android-alkalmazások: [Lapnito a Google Playen](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Jogi nyilatkozat:** A Pocket Seismograph kutatási és oktatási eszköz. NEM helyettesíti a hitelesített szeizmikus műszereket, a statikus mérnöki felméréseket vagy a jogi bizonyítékokat. A gyorsulásmérők készülékenként eltérnek — használd a kalibrációs varázslót. Földrengés-előrejelzéshez használd az országod hivatalos riasztórendszerét.

@@ -58,7 +58,7 @@ Start/Pause/Resume/Save — పేరు+నోట్+ట్యాగ్‌ల�
 
 ## డెవలపర్
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — చెక్ రిపబ్లిక్. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
+[lapnito.cz s.r.o.](https://lapnito.cz) — చెక్ రిపబ్లిక్. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 ---
 <p align="center">చెక్ రిపబ్లిక్‌లో ❤️ తో తయారు చేయబడింది — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

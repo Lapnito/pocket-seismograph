@@ -84,7 +84,7 @@ MMI-skalaen (I = ikke mærket, X+ = ekstrem) beskriver, hvor kraftigt et jordsk�
 [lapnito.cz s.r.o.](https://lapnito.cz) — lille uafhængigt udviklingsstudie i Tjekkiet. Reklamefri, privatlivsvenlige værktøjsapps til iOS og Android.
 
 - E-mail: tom@lapnito.cz
-- Flere iOS-apps: [Lapnito i App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Flere iOS-apps: [Lapnito i App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Flere Android-apps: [Lapnito på Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Ansvarsfraskrivelse:** Pocket Seismograph er et forsknings- og undervisningsværktøj. Det erstatter IKKE certificerede seismiske instrumenter, bygningstekniske vurderinger eller juridisk bevismateriale. Accelerometre varierer fra enhed til enhed — brug kalibreringsguiden. Til tidlig jordskælvsvarsling skal du bruge dit lands officielle varslingssystem.

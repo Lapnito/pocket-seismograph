@@ -84,7 +84,7 @@ Die **kalibrasieassistent** meet die eie ruisvloer van jou toestel (foon 30 seko
 [lapnito.cz s.r.o.](https://lapnito.cz) — 'n klein onafhanklike ontwikkelingstudio in Tsjeggië. Advertensievrye nutsprogramme met privaatheid eerste, vir iOS en Android.
 
 - E-pos: tom@lapnito.cz
-- Meer iOS-programme: [Lapnito in die App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Meer iOS-programme: [Lapnito in die App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Meer Android-programme: [Lapnito op Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Vrywaring:** Pocket Seismograph is 'n navorsings- en onderriginstrument. Dit VERVANG NIE gesertifiseerde seismiese instrumente, struktuuringenieursverslae of regsbewyse nie. Versnellingsmeters verskil van toestel tot toestel — gebruik die kalibrasieassistent. Gebruik die amptelike waarskuwingstelsel van jou land vir aardbewingswaarskuwings.

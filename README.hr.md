@@ -84,7 +84,7 @@ Ljestvica MMI (I = neosjetno, X+ = ekstremno) opisuje koliko se snažno potres *
 [lapnito.cz s.r.o.](https://lapnito.cz) — mali neovisni razvojni studio iz Češke. Uslužne aplikacije bez oglasa, usmjerene na privatnost, za iOS i Android.
 
 - E-pošta: tom@lapnito.cz
-- Više iOS aplikacija: [Lapnito na App Storeu](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Više iOS aplikacija: [Lapnito na App Storeu](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Više Android aplikacija: [Lapnito na Google Playu](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Pravna napomena:** Pocket Seismograph je istraživački i obrazovni alat. NE zamjenjuje certificirane seizmičke instrumente, statičke procjene niti pravne dokaze. Akcelerometri se razlikuju od uređaja do uređaja — upotrijebite čarobnjak za kalibraciju. Za upozorenja na potres koristite službeni sustav uzbunjivanja u svojoj zemlji.

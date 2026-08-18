@@ -84,7 +84,7 @@ MMI-asteikko (I = ei tunnu, X+ = äärimmäinen) kuvaa, kuinka voimakkaana maanj
 [lapnito.cz s.r.o.](https://lapnito.cz) — pieni riippumaton kehitysstudio Tšekissä. Mainoksettomia, yksityisyyttä kunnioittavia työkalusovelluksia iOS:lle ja Androidille.
 
 - Sähköposti: tom@lapnito.cz
-- Lisää iOS-sovelluksia: [Lapnito App Storessa](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Lisää iOS-sovelluksia: [Lapnito App Storessa](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Lisää Android-sovelluksia: [Lapnito Google Playssa](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Vastuuvapauslauseke:** Pocket Seismograph on tutkimus- ja opetustyökalu. Se EI korvaa sertifioituja seismisiä laitteita, rakennesuunnittelijan arviointeja eikä oikeudellista todistusaineistoa. Kiihtyvyysanturit vaihtelevat laitteittain — käytä kalibrointiopasta. Maanjäristysten ennakkovaroituksiin käytä maasi virallista hälytysjärjestelmää.

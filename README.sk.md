@@ -84,7 +84,7 @@ Stupnica MMI (I = nepociťované, X+ = extrémne) opisuje, ako silno je zemetras
 [lapnito.cz s.r.o.](https://lapnito.cz) — malé nezávislé vývojárske štúdio v Česku. Úžitkové aplikácie bez reklám s dôrazom na súkromie pre iOS a Android.
 
 - E-mail: tom@lapnito.cz
-- Ďalšie iOS aplikácie: [Lapnito v App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Ďalšie iOS aplikácie: [Lapnito v App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Ďalšie Android aplikácie: [Lapnito na Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Právne upozornenie:** Pocket Seismograph je výskumný a vzdelávací nástroj. NENAHRÁDZA certifikované seizmické prístroje, statické posudky ani právne dôkazy. Akcelerometre sa medzi zariadeniami líšia — použite sprievodcu kalibráciou. Na varovanie pred zemetrasením používajte oficiálny výstražný systém vo svojej krajine.

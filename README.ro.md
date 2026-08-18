@@ -84,7 +84,7 @@ Scara MMI (I = nesimțit, X+ = extrem) descrie cât de puternic este *resimțit*
 [lapnito.cz s.r.o.](https://lapnito.cz) — mic studio independent de dezvoltare din Cehia. Aplicații utilitare fără reclame, axate pe confidențialitate, pentru iOS și Android.
 
 - E-mail: tom@lapnito.cz
-- Alte aplicații iOS: [Lapnito în App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Alte aplicații iOS: [Lapnito în App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Alte aplicații Android: [Lapnito pe Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Precizare juridică:** Pocket Seismograph este un instrument de cercetare și educație. NU înlocuiește instrumentele seismice certificate, expertizele de inginerie structurală sau probele juridice. Accelerometrele diferă de la un dispozitiv la altul — folosește asistentul de calibrare. Pentru avertizare la cutremur, folosește sistemul oficial de alertă din țara ta.

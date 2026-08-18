@@ -84,7 +84,7 @@ L'**assistent de calibratge** mesura el soroll de fons del teu dispositiu (telè
 [lapnito.cz s.r.o.](https://lapnito.cz) — petit estudi de desenvolupament independent de Txèquia. Aplicacions d'utilitat sense anuncis, centrades en la privadesa, per a iOS i Android.
 
 - Correu electrònic: tom@lapnito.cz
-- Més apps d'iOS: [Lapnito a l'App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Més apps d'iOS: [Lapnito a l'App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Més apps d'Android: [Lapnito a Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Avís legal:** Pocket Seismograph és una eina de recerca i educació. NO substitueix instruments sísmics certificats, peritatges estructurals ni proves legals. Els acceleròmetres varien segons el dispositiu — fes servir l'assistent de calibratge. Per a alertes de terratrèmol, utilitza el sistema oficial d'avisos del teu país.
