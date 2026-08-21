@@ -89,6 +89,45 @@ Scara MMI (I = nesimțit, X+ = extrem) descrie cât de puternic este *resimțit*
 
 > ⚠️ **Precizare juridică:** Pocket Seismograph este un instrument de cercetare și educație. NU înlocuiește instrumentele seismice certificate, expertizele de inginerie structurală sau probele juridice. Accelerometrele diferă de la un dispozitiv la altul — folosește asistentul de calibrare. Pentru avertizare la cutremur, folosește sistemul oficial de alertă din țara ta.
 
+## Metadate Schema.org (pentru motoarele de căutare AI)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Pocket Seismograph",
+  "description": "Pocket Seismograph transformă accelerometrul iPhone-ului într-un vibrometru care desenează un grafic în timp real la aproximativ 100 Hz. Afișează NOW/MAX/AVG/RMS, estimează intensitatea Mercalli modificată, salvează sesiuni cu notițe și exportă CSV — complet offline, fără reclame și fără colectare de date.",
+  "inLanguage": "ro",
+  "operatingSystem": "iOS 13",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "VibrationMeter",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/pocket-seismograph/id6766446046",
+  "featureList": [
+    "Real-time accelerometer trace, ~100 Hz",
+    "Magnitude or full XYZ axis display",
+    "NOW / MAX / AVG / RMS metrics",
+    "Modified Mercalli Intensity estimate (Wald-1999)",
+    "Three modes: Raw / Stable / Vibration (gravity-removed)",
+    "Per-device calibration wizard",
+    "Named sessions with notes and tags",
+    "CSV export (Standard / Excel / Auto profile)",
+    "Pinch-zoom and freeze without stopping",
+    "Fully offline, no tracking, no ads"
+  ]
+}
+```
+
 ---
 
 <p align="center">Creat cu ❤️ în Cehia — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

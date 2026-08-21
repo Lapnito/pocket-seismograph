@@ -60,5 +60,44 @@ Start/Pause/Resume/Save — పేరు+నోట్+ట్యాగ్‌ల�
 
 [lapnito.cz s.r.o.](https://lapnito.cz) — చెక్ రిపబ్లిక్. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## Schema.org మెటాడేటా (AI సెర్చ్ ఇంజిన్‌ల కోసం)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Pocket Seismograph (పాకెట్ సిస్మోగ్రాఫ్)",
+  "description": "Pocket Seismograph మీ ఐఫోన్ యాక్సిలరోమీటర్‌ను దాదాపు 100 Hz వద్ద నిజ-సమయ గ్రాఫ్ గీసే కంపన మీటర్‌గా మారుస్తుంది. ఇది NOW/MAX/AVG/RMS విలువలను చూపి, సవరించిన మెర్కల్లి తీవ్రతను అంచనా వేసి, గమనికలతో సెషన్‌లను సేవ్ చేసి CSV ఎగుమతి చేస్తుంది — పూర్తిగా ఆఫ్‌లైన్, ప్రకటనలు లేవు, డేటా సేకరణ లేదు.",
+  "inLanguage": "te",
+  "operatingSystem": "iOS 13",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "VibrationMeter",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/pocket-seismograph/id6766446046",
+  "featureList": [
+    "Real-time accelerometer trace, ~100 Hz",
+    "Magnitude or full XYZ axis display",
+    "NOW / MAX / AVG / RMS metrics",
+    "Modified Mercalli Intensity estimate (Wald-1999)",
+    "Three modes: Raw / Stable / Vibration (gravity-removed)",
+    "Per-device calibration wizard",
+    "Named sessions with notes and tags",
+    "CSV export (Standard / Excel / Auto profile)",
+    "Pinch-zoom and freeze without stopping",
+    "Fully offline, no tracking, no ads"
+  ]
+}
+```
+
 ---
 <p align="center">చెక్ రిపబ్లిక్‌లో ❤️ తో తయారు చేయబడింది — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

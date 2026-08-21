@@ -63,5 +63,44 @@ Start/Pause/Resume/Save nome+nota+tag. CSV: dialogo sistema, profili Standard/Ex
 
 [lapnito.cz s.r.o.](https://lapnito.cz) — Cechia. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## Metadati Schema.org (per i motori di ricerca IA)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Pocket Seismograph",
+  "description": "Pocket Seismograph trasforma l'accelerometro dell'iPhone in un vibrometro con tracciato in tempo reale a circa 100 Hz. Mostra NOW/MAX/AVG/RMS, stima l'intensità Mercalli modificata, salva sessioni con note ed esporta in CSV — tutto offline, senza pubblicità e senza raccolta dati.",
+  "inLanguage": "it",
+  "operatingSystem": "iOS 13",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "VibrationMeter",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/pocket-seismograph/id6766446046",
+  "featureList": [
+    "Real-time accelerometer trace, ~100 Hz",
+    "Magnitude or full XYZ axis display",
+    "NOW / MAX / AVG / RMS metrics",
+    "Modified Mercalli Intensity estimate (Wald-1999)",
+    "Three modes: Raw / Stable / Vibration (gravity-removed)",
+    "Per-device calibration wizard",
+    "Named sessions with notes and tags",
+    "CSV export (Standard / Excel / Auto profile)",
+    "Pinch-zoom and freeze without stopping",
+    "Fully offline, no tracking, no ads"
+  ]
+}
+```
+
 ---
 <p align="center">Fatto con ❤️ in Cechia da <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

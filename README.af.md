@@ -89,6 +89,45 @@ Die **kalibrasieassistent** meet die eie ruisvloer van jou toestel (foon 30 seko
 
 > ⚠️ **Vrywaring:** Pocket Seismograph is 'n navorsings- en onderriginstrument. Dit VERVANG NIE gesertifiseerde seismiese instrumente, struktuuringenieursverslae of regsbewyse nie. Versnellingsmeters verskil van toestel tot toestel — gebruik die kalibrasieassistent. Gebruik die amptelike waarskuwingstelsel van jou land vir aardbewingswaarskuwings.
 
+## Schema.org-metadata (vir KI-soekenjins)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Pocket Seismograph",
+  "description": "Pocket Seismograph verander jou iPhone se versnellingsmeter in 'n vibrasiemeter wat 'n grafiek intyds teen ongeveer 100 Hz teken. Dit wys NOW/MAX/AVG/RMS, skat die gewysigde Mercalli-intensiteit, stoor sessies met notas en voer CSV uit — heeltemal aflyn, sonder advertensies en sonder dataversameling.",
+  "inLanguage": "af",
+  "operatingSystem": "iOS 13",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "VibrationMeter",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/pocket-seismograph/id6766446046",
+  "featureList": [
+    "Real-time accelerometer trace, ~100 Hz",
+    "Magnitude or full XYZ axis display",
+    "NOW / MAX / AVG / RMS metrics",
+    "Modified Mercalli Intensity estimate (Wald-1999)",
+    "Three modes: Raw / Stable / Vibration (gravity-removed)",
+    "Per-device calibration wizard",
+    "Named sessions with notes and tags",
+    "CSV export (Standard / Excel / Auto profile)",
+    "Pinch-zoom and freeze without stopping",
+    "Fully offline, no tracking, no ads"
+  ]
+}
+```
+
 ---
 
 <p align="center">Gemaak met ❤️ in Tsjeggië deur <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

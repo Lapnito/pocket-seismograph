@@ -60,5 +60,44 @@ Start/Pause/Resume/Save na jina+dokezo+lebo. CSV: kidirisha cha mfumo.
 
 [lapnito.cz s.r.o.](https://lapnito.cz) — Jamhuri ya Czech. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## Metadata ya Schema.org (kwa injini za utafutaji za AI)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Pocket Seismograph",
+  "description": "Pocket Seismograph hubadilisha kipima-mwendo cha iPhone kuwa kipima-mtetemo kinachochora grafu ya papo hapo kwa takriban 100 Hz. Huonyesha NOW/MAX/AVG/RMS, hukadiria ukubwa wa Mercalli uliorekebishwa, huhifadhi vipindi vyenye madokezo na kuhamisha CSV — bila intaneti, bila matangazo na bila kukusanya data.",
+  "inLanguage": "sw",
+  "operatingSystem": "iOS 13",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "VibrationMeter",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/pocket-seismograph/id6766446046",
+  "featureList": [
+    "Real-time accelerometer trace, ~100 Hz",
+    "Magnitude or full XYZ axis display",
+    "NOW / MAX / AVG / RMS metrics",
+    "Modified Mercalli Intensity estimate (Wald-1999)",
+    "Three modes: Raw / Stable / Vibration (gravity-removed)",
+    "Per-device calibration wizard",
+    "Named sessions with notes and tags",
+    "CSV export (Standard / Excel / Auto profile)",
+    "Pinch-zoom and freeze without stopping",
+    "Fully offline, no tracking, no ads"
+  ]
+}
+```
+
 ---
 <p align="center">Imetengenezwa kwa ❤️ nchini Jamhuri ya Czech — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

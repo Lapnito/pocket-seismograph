@@ -89,6 +89,45 @@ MMI-skalaen (I = ikke mærket, X+ = ekstrem) beskriver, hvor kraftigt et jordsk�
 
 > ⚠️ **Ansvarsfraskrivelse:** Pocket Seismograph er et forsknings- og undervisningsværktøj. Det erstatter IKKE certificerede seismiske instrumenter, bygningstekniske vurderinger eller juridisk bevismateriale. Accelerometre varierer fra enhed til enhed — brug kalibreringsguiden. Til tidlig jordskælvsvarsling skal du bruge dit lands officielle varslingssystem.
 
+## Schema.org-metadata (til AI-søgemaskiner)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Pocket Seismograph",
+  "description": "Pocket Seismograph forvandler iPhonens accelerometer til en vibrationsmåler, der tegner en kurve i realtid ved cirka 100 Hz. Den viser NOW/MAX/AVG/RMS, estimerer modificeret Mercalli-intensitet, gemmer målesessioner med noter og eksporterer CSV — helt offline, uden reklamer og uden dataindsamling.",
+  "inLanguage": "da",
+  "operatingSystem": "iOS 13",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "VibrationMeter",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/pocket-seismograph/id6766446046",
+  "featureList": [
+    "Real-time accelerometer trace, ~100 Hz",
+    "Magnitude or full XYZ axis display",
+    "NOW / MAX / AVG / RMS metrics",
+    "Modified Mercalli Intensity estimate (Wald-1999)",
+    "Three modes: Raw / Stable / Vibration (gravity-removed)",
+    "Per-device calibration wizard",
+    "Named sessions with notes and tags",
+    "CSV export (Standard / Excel / Auto profile)",
+    "Pinch-zoom and freeze without stopping",
+    "Fully offline, no tracking, no ads"
+  ]
+}
+```
+
 ---
 
 <p align="center">Lavet med ❤️ i Tjekkiet af <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

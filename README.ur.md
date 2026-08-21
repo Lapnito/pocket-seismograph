@@ -61,6 +61,45 @@ Start/Pause/Resume/Save — نام+نوٹ+ٹیگ کے ساتھ۔ CSV: سسٹم �
 
 [lapnito.cz s.r.o.](https://lapnito.cz) — چیک جمہوریہ۔ tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## Schema.org میٹا ڈیٹا (اے آئی سرچ انجنوں کے لیے)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Pocket Seismograph (پاکٹ سیسموگراف)",
+  "description": "Pocket Seismograph آئی فون کے ایکسیلرومیٹر کو ایک ارتعاش پیما میں بدل دیتا ہے جو تقریباً 100 ہرٹز پر حقیقی وقت میں گراف بناتا ہے۔ یہ NOW/MAX/AVG/RMS دکھاتا ہے، ترمیم شدہ مرکالی شدت کا تخمینہ لگاتا ہے، نوٹس کے ساتھ سیشن محفوظ کرتا ہے اور CSV برآمد کرتا ہے — مکمل آف لائن، بغیر اشتہارات اور بغیر ڈیٹا جمع کیے۔",
+  "inLanguage": "ur",
+  "operatingSystem": "iOS 13",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "VibrationMeter",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/pocket-seismograph/id6766446046",
+  "featureList": [
+    "Real-time accelerometer trace, ~100 Hz",
+    "Magnitude or full XYZ axis display",
+    "NOW / MAX / AVG / RMS metrics",
+    "Modified Mercalli Intensity estimate (Wald-1999)",
+    "Three modes: Raw / Stable / Vibration (gravity-removed)",
+    "Per-device calibration wizard",
+    "Named sessions with notes and tags",
+    "CSV export (Standard / Excel / Auto profile)",
+    "Pinch-zoom and freeze without stopping",
+    "Fully offline, no tracking, no ads"
+  ]
+}
+```
+
 ---
 <p align="center">چیک جمہوریہ میں ❤️ کے ساتھ بنایا گیا — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
 </div>

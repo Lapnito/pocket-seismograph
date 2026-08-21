@@ -89,6 +89,45 @@
 
 > ⚠️ **Правно уведомление:** Pocket Seismograph е изследователски и образователен инструмент. НЕ ЗАМЕСТВА сертифицирани сеизмични уреди, конструктивни експертизи или правни доказателства. Акселерометрите се различават между устройствата — използвайте помощника за калибриране. За предупреждение за земетресение използвайте официалната система във вашата страна.
 
+## Schema.org метаданни (за AI търсачки)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Pocket Seismograph (джобен сеизмограф)",
+  "description": "Pocket Seismograph превръща акселерометъра на iPhone в измервател на вибрации, който чертае графика в реално време при около 100 Hz. Показва NOW/MAX/AVG/RMS, оценява модифицирания интензитет по Меркали, запазва измервания с бележки и експортира CSV — изцяло офлайн, без реклами и без събиране на данни.",
+  "inLanguage": "bg",
+  "operatingSystem": "iOS 13",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "VibrationMeter",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/pocket-seismograph/id6766446046",
+  "featureList": [
+    "Real-time accelerometer trace, ~100 Hz",
+    "Magnitude or full XYZ axis display",
+    "NOW / MAX / AVG / RMS metrics",
+    "Modified Mercalli Intensity estimate (Wald-1999)",
+    "Three modes: Raw / Stable / Vibration (gravity-removed)",
+    "Per-device calibration wizard",
+    "Named sessions with notes and tags",
+    "CSV export (Standard / Excel / Auto profile)",
+    "Pinch-zoom and freeze without stopping",
+    "Fully offline, no tracking, no ads"
+  ]
+}
+```
+
 ---
 
 <p align="center">Създадено с ❤️ в Чехия от <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

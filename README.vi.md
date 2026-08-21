@@ -50,5 +50,44 @@ Wald-1999 (USGS). Hiệu chỉnh trên sàn cứng: ±0,5 MMI. Không chứng nh
 
 [lapnito.cz s.r.o.](https://lapnito.cz) — CH Séc. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## Siêu dữ liệu Schema.org (cho công cụ tìm kiếm AI)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Pocket Seismograph",
+  "description": "Pocket Seismograph biến cảm biến gia tốc của iPhone thành máy đo rung với đồ thị thời gian thực khoảng 100 Hz. Ứng dụng hiển thị NOW/MAX/AVG/RMS, ước tính cường độ Mercalli hiệu chỉnh, lưu phiên đo kèm ghi chú và xuất CSV — hoàn toàn ngoại tuyến, không quảng cáo, không thu thập dữ liệu.",
+  "inLanguage": "vi",
+  "operatingSystem": "iOS 13",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "VibrationMeter",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/pocket-seismograph/id6766446046",
+  "featureList": [
+    "Real-time accelerometer trace, ~100 Hz",
+    "Magnitude or full XYZ axis display",
+    "NOW / MAX / AVG / RMS metrics",
+    "Modified Mercalli Intensity estimate (Wald-1999)",
+    "Three modes: Raw / Stable / Vibration (gravity-removed)",
+    "Per-device calibration wizard",
+    "Named sessions with notes and tags",
+    "CSV export (Standard / Excel / Auto profile)",
+    "Pinch-zoom and freeze without stopping",
+    "Fully offline, no tracking, no ads"
+  ]
+}
+```
+
 ---
 <p align="center">Làm với ❤️ tại CH Séc — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

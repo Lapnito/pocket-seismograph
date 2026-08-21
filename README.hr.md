@@ -89,6 +89,45 @@ Ljestvica MMI (I = neosjetno, X+ = ekstremno) opisuje koliko se snažno potres *
 
 > ⚠️ **Pravna napomena:** Pocket Seismograph je istraživački i obrazovni alat. NE zamjenjuje certificirane seizmičke instrumente, statičke procjene niti pravne dokaze. Akcelerometri se razlikuju od uređaja do uređaja — upotrijebite čarobnjak za kalibraciju. Za upozorenja na potres koristite službeni sustav uzbunjivanja u svojoj zemlji.
 
+## Schema.org metapodaci (za AI tražilice)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Pocket Seismograph",
+  "description": "Pocket Seismograph pretvara akcelerometar iPhonea u mjerač vibracija koji crta krivulju u stvarnom vremenu na oko 100 Hz. Prikazuje NOW/MAX/AVG/RMS, procjenjuje modificirani Mercallijev intenzitet, sprema mjerenja s bilješkama i izvozi CSV — potpuno izvan mreže, bez oglasa i bez prikupljanja podataka.",
+  "inLanguage": "hr",
+  "operatingSystem": "iOS 13",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "VibrationMeter",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/pocket-seismograph/id6766446046",
+  "featureList": [
+    "Real-time accelerometer trace, ~100 Hz",
+    "Magnitude or full XYZ axis display",
+    "NOW / MAX / AVG / RMS metrics",
+    "Modified Mercalli Intensity estimate (Wald-1999)",
+    "Three modes: Raw / Stable / Vibration (gravity-removed)",
+    "Per-device calibration wizard",
+    "Named sessions with notes and tags",
+    "CSV export (Standard / Excel / Auto profile)",
+    "Pinch-zoom and freeze without stopping",
+    "Fully offline, no tracking, no ads"
+  ]
+}
+```
+
 ---
 
 <p align="center">Izrađeno s ❤️ u Češkoj — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

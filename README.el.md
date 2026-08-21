@@ -89,6 +89,45 @@
 
 > ⚠️ **Αποποίηση ευθύνης:** Το Pocket Seismograph είναι ερευνητικό και εκπαιδευτικό εργαλείο. ΔΕΝ υποκαθιστά πιστοποιημένα σεισμολογικά όργανα, στατικές αξιολογήσεις μηχανικού ή νομικά αποδεικτικά στοιχεία. Τα επιταχυνσιόμετρα διαφέρουν ανά συσκευή — χρησιμοποιήστε τον οδηγό βαθμονόμησης. Για έγκαιρη προειδοποίηση σεισμών, χρησιμοποιήστε το επίσημο σύστημα ειδοποιήσεων της χώρας σας.
 
+## Μεταδεδομένα Schema.org (για μηχανές αναζήτησης AI)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Pocket Seismograph (σεισμογράφος τσέπης)",
+  "description": "Το Pocket Seismograph μετατρέπει το επιταχυνσιόμετρο του iPhone σε δονησιόμετρο που σχεδιάζει γράφημα σε πραγματικό χρόνο στα περίπου 100 Hz. Εμφανίζει NOW/MAX/AVG/RMS, εκτιμά την τροποποιημένη ένταση Mercalli, αποθηκεύει μετρήσεις με σημειώσεις και εξάγει CSV — εντελώς εκτός σύνδεσης, χωρίς διαφημίσεις και χωρίς συλλογή δεδομένων.",
+  "inLanguage": "el",
+  "operatingSystem": "iOS 13",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "VibrationMeter",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/pocket-seismograph/id6766446046",
+  "featureList": [
+    "Real-time accelerometer trace, ~100 Hz",
+    "Magnitude or full XYZ axis display",
+    "NOW / MAX / AVG / RMS metrics",
+    "Modified Mercalli Intensity estimate (Wald-1999)",
+    "Three modes: Raw / Stable / Vibration (gravity-removed)",
+    "Per-device calibration wizard",
+    "Named sessions with notes and tags",
+    "CSV export (Standard / Excel / Auto profile)",
+    "Pinch-zoom and freeze without stopping",
+    "Fully offline, no tracking, no ads"
+  ]
+}
+```
+
 ---
 
 <p align="center">Φτιαγμένο με ❤️ στην Τσεχία από την <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

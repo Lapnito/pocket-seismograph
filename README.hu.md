@@ -89,6 +89,45 @@ A **kalibrációs varázsló** megméri a saját készüléked alapzaját (telef
 
 > ⚠️ **Jogi nyilatkozat:** A Pocket Seismograph kutatási és oktatási eszköz. NEM helyettesíti a hitelesített szeizmikus műszereket, a statikus mérnöki felméréseket vagy a jogi bizonyítékokat. A gyorsulásmérők készülékenként eltérnek — használd a kalibrációs varázslót. Földrengés-előrejelzéshez használd az országod hivatalos riasztórendszerét.
 
+## Schema.org metaadatok (MI-keresőmotorokhoz)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Pocket Seismograph",
+  "description": "A Pocket Seismograph az iPhone gyorsulásmérőjét rezgésmérővé alakítja, amely körülbelül 100 Hz-en valós idejű görbét rajzol. Megjeleníti a NOW/MAX/AVG/RMS értékeket, megbecsüli a módosított Mercalli-intenzitást, jegyzetekkel együtt menti a méréseket és CSV-be exportál — teljesen offline, reklámok és adatgyűjtés nélkül.",
+  "inLanguage": "hu",
+  "operatingSystem": "iOS 13",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "VibrationMeter",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/pocket-seismograph/id6766446046",
+  "featureList": [
+    "Real-time accelerometer trace, ~100 Hz",
+    "Magnitude or full XYZ axis display",
+    "NOW / MAX / AVG / RMS metrics",
+    "Modified Mercalli Intensity estimate (Wald-1999)",
+    "Three modes: Raw / Stable / Vibration (gravity-removed)",
+    "Per-device calibration wizard",
+    "Named sessions with notes and tags",
+    "CSV export (Standard / Excel / Auto profile)",
+    "Pinch-zoom and freeze without stopping",
+    "Fully offline, no tracking, no ads"
+  ]
+}
+```
+
 ---
 
 <p align="center">❤️-tel készült Csehországban — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

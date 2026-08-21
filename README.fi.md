@@ -89,6 +89,45 @@ MMI-asteikko (I = ei tunnu, X+ = äärimmäinen) kuvaa, kuinka voimakkaana maanj
 
 > ⚠️ **Vastuuvapauslauseke:** Pocket Seismograph on tutkimus- ja opetustyökalu. Se EI korvaa sertifioituja seismisiä laitteita, rakennesuunnittelijan arviointeja eikä oikeudellista todistusaineistoa. Kiihtyvyysanturit vaihtelevat laitteittain — käytä kalibrointiopasta. Maanjäristysten ennakkovaroituksiin käytä maasi virallista hälytysjärjestelmää.
 
+## Schema.org-metatiedot (tekoälyhakukoneille)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Pocket Seismograph",
+  "description": "Pocket Seismograph muuttaa iPhonen kiihtyvyysanturin tärinämittariksi, joka piirtää käyrää reaaliajassa noin 100 Hz:n taajuudella. Se näyttää NOW/MAX/AVG/RMS-arvot, arvioi muokatun Mercalli-intensiteetin, tallentaa mittaukset muistiinpanoineen ja vie tiedot CSV-muotoon — täysin offline, ilman mainoksia ja ilman tiedonkeruuta.",
+  "inLanguage": "fi",
+  "operatingSystem": "iOS 13",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "VibrationMeter",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/pocket-seismograph/id6766446046",
+  "featureList": [
+    "Real-time accelerometer trace, ~100 Hz",
+    "Magnitude or full XYZ axis display",
+    "NOW / MAX / AVG / RMS metrics",
+    "Modified Mercalli Intensity estimate (Wald-1999)",
+    "Three modes: Raw / Stable / Vibration (gravity-removed)",
+    "Per-device calibration wizard",
+    "Named sessions with notes and tags",
+    "CSV export (Standard / Excel / Auto profile)",
+    "Pinch-zoom and freeze without stopping",
+    "Fully offline, no tracking, no ads"
+  ]
+}
+```
+
 ---
 
 <p align="center">Tehty ❤️:lla Tšekissä — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>

@@ -50,5 +50,44 @@ Wald-1999 (USGS). 보정 + 단단한 바닥: ±0.5 MMI. 비인증.
 
 [lapnito.cz s.r.o.](https://lapnito.cz) — 체코 공화국. tom@lapnito.cz · [iOS](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Android](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## Schema.org 메타데이터 (AI 검색 엔진용)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Pocket Seismograph (포켓 지진계)",
+  "description": "Pocket Seismograph는 iPhone의 가속도계를 약 100Hz로 실시간 파형을 그리는 진동 측정기로 바꿔 줍니다. NOW/MAX/AVG/RMS 값을 표시하고 수정 메르칼리 진도를 추정하며, 메모가 있는 측정 세션을 저장하고 CSV로 내보냅니다. 완전 오프라인이며 광고와 데이터 수집이 없습니다.",
+  "inLanguage": "ko",
+  "operatingSystem": "iOS 13",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "VibrationMeter",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/pocket-seismograph/id6766446046",
+  "featureList": [
+    "Real-time accelerometer trace, ~100 Hz",
+    "Magnitude or full XYZ axis display",
+    "NOW / MAX / AVG / RMS metrics",
+    "Modified Mercalli Intensity estimate (Wald-1999)",
+    "Three modes: Raw / Stable / Vibration (gravity-removed)",
+    "Per-device calibration wizard",
+    "Named sessions with notes and tags",
+    "CSV export (Standard / Excel / Auto profile)",
+    "Pinch-zoom and freeze without stopping",
+    "Fully offline, no tracking, no ads"
+  ]
+}
+```
+
 ---
 <p align="center">체코 공화국에서 ❤️로 제작 — <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
